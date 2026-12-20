@@ -2,6 +2,8 @@
 
 Visualización interactiva en 3D de un detector de partículas tipo ATLAS, construida con React y Three.js. El proyecto explora cómo representar sistemas físicos complejos —geometría de un detector, campo magnético y trazas de eventos— en una interfaz web en tiempo real, una habilidad directamente aplicable a gemelos digitales y visualización industrial.
 
+**Demo en vivo:** https://simulador-calorimetros-3d.vercel.app
+
 ## Qué hace
 
 - Genera proceduralmente los módulos de un calorímetro cilíndrico (384 bloques distribuidos en anillos).
