@@ -4,7 +4,7 @@ Visualización interactiva en 3D de un detector de partículas tipo ATLAS, const
 
 **Demo en vivo:** https://simulador-calorimetros-3d.vercel.app
 
-![Captura de simulador-calorimetros-3d](https://s0.wp.com/mshots/v1/https%3A%2F%2Fsimulador-calorimetros-3d.vercel.app?w=1200)
+![Captura](docs/simulador-screenshot.png)
 
 ## Qué hace
 
